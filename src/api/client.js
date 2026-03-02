@@ -2,7 +2,7 @@ import axios from 'axios';
 
 const FALLBACK_API_HOST =
   typeof window !== 'undefined' && window.location.hostname.endsWith('vercel.app')
-    ? 'https://project-kisinia.onrender.com'
+    ? 'https://kisiniaprojectfinal.onrender.com/'
     : 'http://127.0.0.1:8000';
 
 const RAW_API_HOST = (import.meta.env.VITE_API_URL || FALLBACK_API_HOST).replace(/\/+$/, '');
@@ -13,10 +13,10 @@ function normalizeApiHost(host) {
   if (typeof window !== 'undefined' && window.location.hostname.endsWith('vercel.app')) {
     // Invalid/relative hosts should never be used in production browser.
     if (!withoutApi || withoutApi.startsWith('/')) {
-      withoutApi = 'https://project-kisinia.onrender.com';
+      withoutApi = 'https://kisiniaprojectfinal.onrender.com';
     }
     if (withoutApi.includes('vercel.app')) {
-      withoutApi = 'https://project-kisinia.onrender.com';
+      withoutApi = 'https://kisiniaprojectfinal.onrender.com';
     }
     if (
       withoutApi.startsWith('http://127.0.0.1') ||
@@ -24,7 +24,7 @@ function normalizeApiHost(host) {
       withoutApi.startsWith('https://127.0.0.1') ||
       withoutApi.startsWith('https://localhost')
     ) {
-      withoutApi = 'https://project-kisinia.onrender.com';
+      withoutApi = 'https://kisiniaprojectfinal.onrender.com';
     }
   }
   if (typeof window !== 'undefined' && window.location.protocol === 'https:' && withoutApi.startsWith('http://')) {
