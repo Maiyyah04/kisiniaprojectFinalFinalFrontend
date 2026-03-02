@@ -1,9 +1,6 @@
 import axios from 'axios';
 
-const FALLBACK_API_HOST =
-  typeof window !== 'undefined' && window.location.hostname.endsWith('vercel.app')
-    ? 'https://kisiniaprojectfinal.onrender.com/'
-    : 'http://127.0.0.1:8000';
+const FALLBACK_API_HOST = 'https://kisiniaprojectfinal.onrender.com/';
 
 const RAW_API_HOST = (import.meta.env.VITE_API_URL || FALLBACK_API_HOST).replace(/\/+$/, '');
 
